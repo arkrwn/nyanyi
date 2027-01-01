@@ -141,6 +141,7 @@ This project is inspired by [**feryadialoi/lyricue**](https://github.com/feryadi
 
 [MIT License](LICENSE)
 
-## Optional support
+## Support
 
-Optional project support: [SociaBuzz](https://sociabuzz.com/arkrwn/give).
+<a href="https://trakteer.id/arkrwn/tip"><img src=".github/assets/trakteer-support.png" alt="Support on Trakteer" width="148" height="40"></a>
+<a href="https://sociabuzz.com/arkrwn/give"><img src=".github/assets/sociabuzz-support.png" alt="Support on SociaBuzz" width="148" height="40"></a>
