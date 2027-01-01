@@ -140,3 +140,7 @@ This project is inspired by [**feryadialoi/lyricue**](https://github.com/feryadi
 ## License
 
 [MIT License](LICENSE)
+
+## Optional support
+
+Optional project support: [SociaBuzz](https://sociabuzz.com/arkrwn/give).
